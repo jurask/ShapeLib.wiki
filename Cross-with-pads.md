@@ -1,7 +1,7 @@
-![Dimensions](https://raw.githubusercontent.com/jurask/ShapeLib/master/doc/cross%20pads1.png)
-![Handles](https://raw.githubusercontent.com/jurask/ShapeLib/master/doc/cross%20pads2.png)
+![Dimensions](https://raw.githubusercontent.com/jurask/ShapeLib/master/doc/cross%20extended1.png)
+![Handles](https://raw.githubusercontent.com/jurask/ShapeLib/master/doc/cross%20extended2.png)
 
-Cross PCell is defined using following parameters:
+Cross with pads PCell is defined using following parameters:
 * Cross length (cl)
 * Pad length (pl)
 * Cross width (cw)
